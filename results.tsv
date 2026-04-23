@@ -1,3 +1,4 @@
 thesis	attempt	metric	baseline	status	summary
 #1	thesis/1-cache-regex-lastindex-to-avoid-repeated-property-lookups	27132.8800	26153.1900	accepted	Cached regex lastIndex in local variable to reduce property lookups. Improved performance by ~3.7%
 #2	thesis/2-pre-compile-replacement-keys-into-set-for-faster-lookup	20339.1400	26000.0000	discarded	Pre-compiling replacement keys into a Set on every function call adds overhead that outweighs the benefit of Set.has() checks. Performance decreased from ~26,000 to 20,339 ops/sec (-22%).
+#8	thesis/8-avoid-redundant-tostring-calls-in-replacesymbols	27289.1200	25094.5800	accepted	Removed redundant toString() calls from node.value, node.selector, and node.params in replaceSymbols. These properties are already strings in the PostCSS API, eliminating unnecessary method call overhead. Performance improved by 8.7%.
