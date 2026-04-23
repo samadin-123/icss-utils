@@ -7,12 +7,12 @@ const replaceValueSymbols = (value, replacements) => {
     const replacement = replacements[matches[0]];
 
     if (replacement) {
+      const lastIndex = matchValueName.lastIndex;
       value =
-        value.slice(0, matches.index) +
-        replacement +
-        value.slice(matchValueName.lastIndex);
+        value.slice(0, matches.index) + replacement + value.slice(lastIndex);
 
-      matchValueName.lastIndex -= matches[0].length - replacement.length;
+      matchValueName.lastIndex =
+        lastIndex - matches[0].length + replacement.length;
     }
   }
 
