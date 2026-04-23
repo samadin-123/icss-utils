@@ -1,1 +1,2 @@
 thesis	attempt	metric	baseline	status	summary
+#1	thesis/1-cache-regex-lastindex-to-avoid-repeated-property-lookups	27132.8800	26153.1900	accepted	Cached regex lastIndex in local variable to reduce property lookups. Improved performance by ~3.7%
